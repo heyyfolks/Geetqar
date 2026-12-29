@@ -1,5 +1,6 @@
 import './globals.css'
 import './geetqar-immersive.css'
+import './geetqar-cinema.css'
 import type { Metadata, Viewport } from 'next'
 import { GlobalAudioDock } from '@/components/global-audio-dock'
 import { getConfig } from '@/lib/config'
