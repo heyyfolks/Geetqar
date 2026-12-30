@@ -107,6 +107,19 @@ export function Hero({ latest, tracks }: { latest?: Track; tracks: Track[] }) {
             <div className="gq-rail-bottom"><span className="gq-side-label">FOLLOW THE FREQUENCY</span><p>New music, moods and moments.</p><div><a href={links.instagram} target="_blank" rel="noreferrer">INSTAGRAM <ArrowUpRight size={12}/></a><a href={links.youtube} target="_blank" rel="noreferrer">YOUTUBE <ArrowUpRight size={12}/></a></div></div>
           </aside>
         </div>
+        <section className="gq-studio" id="room">
+          <div className="gq-studio-heading"><div><span className="gq-side-label">GEETQAR AFTER HOURS / ROOM 01</span><h2>Step inside the <em>sound.</em></h2><p>A little room for the things that happen between the tracks.</p></div><span className="gq-studio-coordinate">28° 36' N — LISTENING FREQUENCY</span></div>
+          <div className="gq-studio-scene">
+            <div className="gq-room-wall"><div className="gq-room-window"><i/><i/><i/></div><div className="gq-room-poster"><span>GQ—001</span><b lang="hi">गीत<br/>कार</b><small>NO LABELS / JUST FEELING</small></div><div className="gq-room-neon">SOUND<br/>LIVES HERE</div></div>
+            <div className="gq-room-sidewall"/>
+            <div className="gq-room-floor"/>
+            <div className="gq-room-desk"><div className="gq-room-screen"><span>GEETQAR RADIO</span><i/><b>PLAY<br/>WHAT<br/>YOU FEEL.</b><small>NOW TRANSMITTING</small></div><div className="gq-room-speaker"><i/><b/></div><div className="gq-room-vinyl"><i/></div><div className="gq-room-keys"><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/></div></div>
+            <a className="gq-hotspot gq-hotspot-one" href="#music"><span>01</span> THE PLAYER <ArrowUpRight size={12}/></a>
+            <a className="gq-hotspot gq-hotspot-two" href="#moods"><span>02</span> MOOD CONSOLE <ArrowUpRight size={12}/></a>
+            <a className="gq-hotspot gq-hotspot-three" href="#lyrics"><span>03</span> LYRIC WALL <ArrowUpRight size={12}/></a>
+            <div className="gq-studio-caption"><span>AN INTERACTIVE SPACE FOR SOUND & STORY</span><span>SCROLL / EXPLORE / LISTEN</span></div>
+          </div>
+        </section>
         <footer className="gq-app-footer"><span>© GEETQAR — AN INDEPENDENT MUSIC UNIVERSE</span><span>BUILT FOR LISTENING, NOT SCROLLING</span><a href="#music">ENTER THE PLAYER ↓</a></footer>
       </div>
     </section>
