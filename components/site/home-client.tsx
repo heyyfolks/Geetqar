@@ -41,7 +41,7 @@ export function HomeClient({ initialTracks, config }: { initialTracks: Track[]; 
       <AmbienceProvider moods={config.moods} defaultEnabled={config.ambience.enabled} tracks={tracks}>
         <main>
           <SiteNav />
-          <Hero latest={tracks[0]} />
+          <Hero latest={tracks[0]} tracks={tracks} />
           <Marquee />
           <MusicExperience tracks={tracks} loading={loading} />
           {s.moods && <MoodRoom tracks={tracks} />}
